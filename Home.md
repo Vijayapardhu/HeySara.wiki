@@ -120,6 +120,6 @@ We welcome contributions!
 
 # 📄 License
 
-Sara is released under the [MIT License](https://github.com/Vijayapardhu/HeySara/LICENSE).
+Sara is released under the [MIT License](https://github.com/Vijayapardhu/HeySara/blob/main/LICENSE).
 
 ---
